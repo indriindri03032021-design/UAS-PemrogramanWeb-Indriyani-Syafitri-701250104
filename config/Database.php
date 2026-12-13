@@ -1,4 +1,5 @@
 <?php
+// Konfigurasi koneksi database MySQL
 declare(strict_types=1);
 
 class Database
