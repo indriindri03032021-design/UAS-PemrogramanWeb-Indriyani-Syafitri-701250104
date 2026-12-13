@@ -1,4 +1,5 @@
 <?php
+// Class Mahasiswa - Kelola data mahasiswa
 declare(strict_types=1);
 
 class Mahasiswa
